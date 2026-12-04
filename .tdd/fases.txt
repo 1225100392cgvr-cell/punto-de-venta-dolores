@@ -1,0 +1,5 @@
+1|test/dinero_test.dart|lib/dominio/dinero.dart
+2|test/producto_test.dart|lib/dominio/producto.dart
+3|test/carrito_test.dart|lib/dominio/carrito.dart
+4|test/datos_test.dart|lib/datos/repositorio_ventas.dart
+5|*|
