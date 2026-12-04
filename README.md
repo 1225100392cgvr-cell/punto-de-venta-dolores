@@ -97,21 +97,6 @@ Guardar y buscar productos, código duplicado, cobrar en transacción, no descon
 ## App corriendo en el emulador
 
 <!-- APP_INICIO -->
-Capturas tomadas en el emulador de Android con `flutter drive` (prueba de integraci&oacute;n `integration_test/capturas_test.dart`, que recorre la app y toma una foto de cada pantalla).
-
-**La app abierta en el emulador**
-
-<img src="capturas/app/00_emulador.png" width="380">
-
-| | | |
-|:-:|:-:|:-:|
-| <img src="capturas/app/01_catalogo_de_productos.png" width="230"><br>Catalogo de productos | <img src="capturas/app/02_carrito_con_iva_y_total.png" width="230"><br>Carrito con iva y total | <img src="capturas/app/03_capturando_el_pago.png" width="230"><br>Capturando el pago |
-| <img src="capturas/app/04_venta_cobrada_con_cambio.png" width="230"><br>Venta cobrada con cambio | <img src="capturas/app/05_busqueda_de_nieves.png" width="230"><br>Busqueda de nieves |   |
-
-**La prueba de integraci&oacute;n ejecutada desde el cmd**
-
-![Prueba de integraci&oacute;n en el cmd](capturas/app/prueba_integracion_cmd.png)
-
 <!-- APP_FIN -->
 
 ---

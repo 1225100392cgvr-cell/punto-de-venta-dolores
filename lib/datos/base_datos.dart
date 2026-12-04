@@ -9,7 +9,9 @@ class BaseDatos {
     if (_db != null && ruta == null) return _db!;
     final destino =
         ruta ?? p.join(await getDatabasesPath(), 'punto_venta_dolores.db');
-    final db = await openDatabase(destino, version: 1, onCreate: crearTablas);
+    // En pruebas (ruta dada) cada apertura es una base nueva e independiente.
+    final db = await openDatabase(destino,
+        version: 1, onCreate: crearTablas, singleInstance: ruta == null);
     if (ruta == null) _db = db;
     return db;
   }
